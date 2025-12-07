@@ -1,0 +1,4 @@
+ESP32 to Switch Sensor
+3v3 -> VCC
+GND -> GND
+D34 -> OUT
